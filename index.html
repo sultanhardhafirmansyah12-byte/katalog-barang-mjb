@@ -46,7 +46,7 @@ const seed=[
 {id:8,name:"Mata Potong 4 inci",code:"5227",cat:"Mesin & Listrik",price:12000,emoji:"⚙️"}];
 let products=JSON.parse(localStorage.getItem("tb_products")||"null")||seed;
 let cart=JSON.parse(sessionStorage.getItem("tb_cart")||"{}"),category="Semua";
-const cats=["Semua","Kran & Plumbing","Perkakas Tangan","Mesin & Listrik","Cat & Bangunan","Paku, Baut & Aksesoris","Perlengkapan Taman","Bahan Bangunan","Lainnya"];
+const cats=["Semua","Kran & Plumbing","Perkakas Tangan","Mesin & Listrik","Bangunan","Paku, Baut & Aksesoris","Perlengkapan Taman","Bahan Bangunan","Lainnya"];
 const money=n=>"Rp"+Number(n||0).toLocaleString("id-ID");
 function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function save(){localStorage.setItem("tb_products",JSON.stringify(products))}
